@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A votre écoute – Échanges au téléphone, en balade ou en salon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&display=swap">
+<style>
+:root{--bg:#faf6ef;--surface:#fff;--ink:#2b2a27;--muted:#6b675f;--accent:#4f7a62;--accent-ink:#fff;--soft:#e8efe9;--line:#e4ddd0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1f1d;--surface:#262a27;--ink:#f0ece4;--muted:#a9a69d;--accent:#8cc0a1;--accent-ink:#13201a;--soft:#2c352f;--line:#3a413c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1f1d;--surface:#262a27;--ink:#f0ece4;--muted:#a9a69d;--accent:#8cc0a1;--accent-ink:#13201a;--soft:#2c352f;--line:#3a413c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:Fraunces,Georgia,serif;font-size:1.35rem;font-weight:600;color:var(--accent);text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
+.hero{padding:48px 0 56px;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem)}
+.hero p{max-width:560px;margin:0 auto 28px;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);border:0;padding:14px 28px;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+section{padding:44px 0}
+section>.wrap>h2{text-align:center;font-size:1.9rem}
+.sub{text-align:center;color:var(--muted);max-width:520px;margin:0 auto 32px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card .ic{font-size:2rem;display:block;margin-bottom:8px}
+.card h3{font-size:1.25rem}
+.card p{color:var(--muted);margin:0 0 10px}
+.tag{display:inline-block;background:var(--soft);color:var(--accent);border-radius:999px;padding:3px 12px;font-size:.85rem}
+.steps{counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.steps div{background:var(--soft);border-radius:16px;padding:22px}
+.steps div::before{counter-increment:s;content:counter(s);display:block;font-family:Fraunces,Georgia,serif;font-size:1.8rem;color:var(--accent)}
+form{max-width:560px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+#ok{display:none;text-align:center;color:var(--accent);font-weight:600}
+.note{max-width:620px;margin:0 auto;text-align:center;color:var(--muted);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="#">🌿 A votre écoute</a><nav><a href="#formats">Formats</a><a href="#contact">Contact</a></nav></header>
+
+<div class="hero">
+<h1>Un temps pour vous, simplement être entendu·e</h1>
+<p>Parler, déposer ce qui pèse, partager une idée ou juste ne pas rester seul·e. Choisissez la forme d’échange qui vous ressemble, sans jugement et en toute confidentialité.</p>
+<a class="btn" href="#contact">Prendre un temps d’échange</a>
+</div>
+</div>
+
+<section id="formats"><div class="wrap">
+<h2>Trois façons d’échanger</h2>
+<p class="sub">Un même accueil bienveillant, dans le cadre où vous vous sentez le plus à l’aise.</p>
+<div class="grid">
+<div class="card"><span class="ic">📞</span><h3>Au téléphone</h3><p>Une conversation en toute simplicité, depuis chez vous, à l’heure qui vous convient.</p><span class="tag">Environ 30 à 60 min</span></div>
+<div class="card"><span class="ic">🚶</span><h3>En balade</h3><p>Marcher côte à côte aide à délier les mots. Parc, bord de rivière, chemin tranquille : on avance à votre rythme.</p><span class="tag">Environ 1 h à 1 h 30</span></div>
+<div class="card"><span class="ic">☕</span><h3>En salon</h3><p>Un lieu calme et chaleureux, une boisson chaude, et du temps pour parler face à face.</p><span class="tag">Environ 1 h</span></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Comment ça se passe</h2>
+<p class="sub">Trois étapes, sans formalité.</p>
+<div class="steps">
+<div><b>Vous nous écrivez</b><br>Choisissez un format et vos disponibilités.</div>
+<div><b>Nous convenons d’un moment</b><br>Nous vous répondons pour fixer la date et le lieu.</div>
+<div><b>Vous êtes écouté·e</b><br>Sans jugement, sans conseil imposé, dans la confidentialité.</div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Réserver un temps d’échange</h2>
+<p class="sub">Appelez-nous au <a href="tel:+33671926510" style="color:var(--accent);font-weight:600;white-space:nowrap">06 71 92 65 10</a>, écrivez-nous à <a href="mailto:celine.chollet38@gmail.com" style="color:var(--accent);font-weight:600;overflow-wrap:anywhere">celine.chollet38@gmail.com</a> ou remplissez ce formulaire : nous revenons vers vous rapidement.</p>
+<form id="f">
+<label>Votre prénom<input name="prenom" required autocomplete="given-name"></label>
+<label>Téléphone ou e-mail<input name="contact" required></label>
+<label>Format souhaité
+<select name="format"><option>Au téléphone</option><option>En balade</option><option>En salon</option></select></label>
+<label>Vos disponibilités<input name="dispo" placeholder="Ex. : mardi après-midi, samedi matin"></label>
+<label>Un mot si vous le souhaitez<textarea name="msg" rows="3"></textarea></label>
+<button class="btn" type="submit">Envoyer ma demande</button>
+<div id="ok">Votre messagerie s’ouvre avec votre demande : il ne reste qu’à l’envoyer. À très bientôt&nbsp;!</div>
+</form>
+</div></section>
+
+<div class="wrap"><p class="note">« A votre écoute » propose un espace d’échange et de présence. Ce n’est ni un service médical ni un service d’urgence. En cas de détresse, appelez le 3114 (numéro national de prévention du suicide, 24 h/24, gratuit) ou le 15.</p></div>
+<footer>© 2026 A votre écoute · <a href="tel:+33671926510" style="color:inherit">06 71 92 65 10</a> · <a href="mailto:celine.chollet38@gmail.com" style="color:inherit">celine.chollet38@gmail.com</a> · Écoute bienveillante et confidentielle</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+var d=new FormData(this);
+var body='Prénom : '+d.get('prenom')+'\nContact : '+d.get('contact')+'\nFormat : '+d.get('format')+'\nDisponibilités : '+d.get('dispo')+'\n\n'+d.get('msg');
+window.location.href='mailto:celine.chollet38@gmail.com?subject='+encodeURIComponent('Demande d’échange – '+d.get('format'))+'&body='+encodeURIComponent(body);
+this.querySelector('button').style.display='none';
+document.getElementById('ok').style.display='block';
+});
+</script>
+</body>
+</html>
